@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Summary_Of_Work__c</fullName>
+    <label>Summary Of Work</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>-Sewer Services</fullName>
+                <default>false</default>
+                <label>-Sewer Services</label>
+            </value>
+            <value>
+                <fullName>-Sewer &amp; Water Services</fullName>
+                <default>false</default>
+                <label>-Sewer &amp; Water Services</label>
+            </value>
+            <value>
+                <fullName>-Water Services</fullName>
+                <default>false</default>
+                <label>-Water Services</label>
+            </value>
+            <value>
+                <fullName>-Cesspool To Sewer Conversion</fullName>
+                <default>false</default>
+                <label>-Cesspool To Sewer Conversion</label>
+            </value>
+            <value>
+                <fullName>-Sewer Tap</fullName>
+                <default>false</default>
+                <label>-Sewer Tap</label>
+            </value>
+            <value>
+                <fullName>-Water Tap</fullName>
+                <default>false</default>
+                <label>-Water Tap</label>
+            </value>
+            <value>
+                <fullName>-Plumbing Services</fullName>
+                <default>false</default>
+                <label>-Plumbing Services</label>
+            </value>
+            <value>
+                <fullName>-Dry Well Installation</fullName>
+                <default>false</default>
+                <label>-Dry Well Installation</label>
+            </value>
+            <value>
+                <fullName>-Cesspool Installation</fullName>
+                <default>false</default>
+                <label>-Cesspool Installation</label>
+            </value>
+            <value>
+                <fullName>-Trap Replacement</fullName>
+                <default>false</default>
+                <label>-Trap Replacement</label>
+            </value>
+            <value>
+                <fullName>-Water Jet</fullName>
+                <default>false</default>
+                <label>-Water Jet</label>
+            </value>
+            <value>
+                <fullName>-Disconnect</fullName>
+                <default>false</default>
+                <label>-Disconnect</label>
+            </value>
+            <value>
+                <fullName>-Reconnect</fullName>
+                <default>false</default>
+                <label>-Reconnect</label>
+            </value>
+            <value>
+                <fullName>-Fire Sprinkler Line</fullName>
+                <default>false</default>
+                <label>-Fire Sprinkler Line</label>
+            </value>
+            <value>
+                <fullName>-Spot Repair</fullName>
+                <default>false</default>
+                <label>-Spot Repair</label>
+            </value>
+            <value>
+                <fullName>-Summary of Work</fullName>
+                <default>false</default>
+                <label>-Summary of Work</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

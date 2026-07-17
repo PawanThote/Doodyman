@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project</fullName>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Accept%2C Decline%2C Hold</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Cancelled</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Checks</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Follow Up</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Future Services</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Invoicing</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Markouts</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>New</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>On Hold</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Permitting</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Permitting Requirements</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Project Closed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Proposal</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Scheduling</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Sign Off%2C Walk Through</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Site Visit</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

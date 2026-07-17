@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PriceService_Restrictions</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(Price_Service_Restrictions__c=TRUE, ISBLANK( Price_Service_Restrictions_Text__c ))</errorConditionFormula>
+    <errorMessage>You Must Fill Out the Price/Service Restrictions Text Box, or Uncheck The Price/Service Restrictions Checkbox.</errorMessage>
+</ValidationRule>

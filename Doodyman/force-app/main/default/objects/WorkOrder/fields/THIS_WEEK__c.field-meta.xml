@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>THIS_WEEK__c</fullName>
+    <businessOwnerUser>lance@thedoodyman.com</businessOwnerUser>
+    <formula>OR(
+    AND(Invoiced_On__c &gt;= DATE(2023, 06, 17), Invoiced_On__c &lt;= DATE(2023, 06, 24)),
+    AND(Paid_On__c &gt;= DATE(2023, 06, 17), Paid_On__c &lt;= DATE(2023, 06, 24)),
+    AND(EndDate &gt;= DATETIMEVALUE(TEXT(DATE(2023, 06, 17)) + &apos;00:00:00&apos;), EndDate &lt;= DATETIMEVALUE(TEXT(DATE(2023, 06, 24)) + &apos;23:59:59&apos;))
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>THIS_WEEK</label>
+    <securityClassification>Public</securityClassification>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

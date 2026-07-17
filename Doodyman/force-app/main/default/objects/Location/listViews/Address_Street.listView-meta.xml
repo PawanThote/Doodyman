@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Address_Street</fullName>
+    <columns>Name</columns>
+    <columns>Address__Street__s</columns>
+    <columns>Address__City__s</columns>
+    <columns>Address__PostalCode__s</columns>
+    <columns>Address__StateCode__s</columns>
+    <filterScope>Everything</filterScope>
+    <label>Address(Street)</label>
+</ListView>
